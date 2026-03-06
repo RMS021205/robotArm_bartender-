@@ -230,7 +230,7 @@ class ActionTasks:
         self.node.get_logger().info(">>> Shaking in progress...")
 
         # 3) 대기 시간 수정
-        self.robot.pause(3.0)
+        self.robot.pause(2.0)
 
         self.node.get_logger().info(">>> Shaking Done.")
 

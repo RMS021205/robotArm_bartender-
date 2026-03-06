@@ -6,7 +6,7 @@ services:
     privileged: true
     environment:
       - DISPLAY=$DISPLAY
-      - ROS_DOMAIN_ID=0
+      - ROS_DOMAIN_ID=77
       - PYTHONUNBUFFERED=1
       - RMW_IMPLEMENTATION=rmw_fastrtps_cpp
       # [통신 해결] 공유 메모리 차단 및 네트워크 통신 강제
@@ -40,7 +40,7 @@ services:
     tty: true
     environment:
       - DISPLAY=$DISPLAY
-      - ROS_DOMAIN_ID=0
+      - ROS_DOMAIN_ID=77
       - PYTHONUNBUFFERED=1
       - RMW_IMPLEMENTATION=rmw_fastrtps_cpp
       # [통신 해결]
@@ -72,7 +72,7 @@ services:
     env_file:
       - .env
     environment:
-      - ROS_DOMAIN_ID=0
+      - ROS_DOMAIN_ID=77
       - PYTHONUNBUFFERED=1
       - RMW_IMPLEMENTATION=rmw_fastrtps_cpp
       # [통신 해결]
@@ -106,7 +106,7 @@ services:
       - .env
     environment:
       - DISPLAY=$DISPLAY
-      - ROS_DOMAIN_ID=0
+      - ROS_DOMAIN_ID=77
       - PYTHONUNBUFFERED=1
       - RMW_IMPLEMENTATION=rmw_fastrtps_cpp
       - FASTRTPS_DEFAULT_PROFILES_FILE=/root/fastdds_shm_disable.xml

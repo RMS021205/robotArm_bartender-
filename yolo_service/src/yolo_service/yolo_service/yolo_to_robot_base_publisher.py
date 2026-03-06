@@ -277,6 +277,7 @@ class YoloRobotBaseVisualizer(Node):
         p_cam3 = rs.rs2_deproject_pixel_to_point(self.intr, [u, v], depth_val)
         p_cam = np.array([p_cam3[0], p_cam3[1], p_cam3[2], 1.0], dtype=np.float64)
         p_base = (self.T_base_cam @ p_cam)[:3]  # (x,y,z)
+        p_base[1] += 0.03
 
         # 6) lock 전에 몇 프레임 누적 + 로그 출력
         self.xyz_buffer.append(p_base)

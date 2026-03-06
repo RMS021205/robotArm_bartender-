@@ -16,10 +16,7 @@ RUN curl -fsSL https://deb.nodesource.com/setup_20.x | bash - \
     && npm install -g @openai/codex \
     && rm -rf /var/lib/apt/lists/*
 
-# 3. RealSense SDK 및 ROS 2 패키지 설치
-RUN apt-get update && apt-get install -y --no-install-recommends \
-    librealsense2-utils librealsense2-dev ros-humble-realsense2-* \
-    && rm -rf /var/lib/apt/lists/*
+# 3. RealSense SDK 패키지 등은 YOLO 파트로 이동되었습니다.
 
 # 4. 환경 설정 미리 등록 (핵심: 접속 시 자동으로 ROS 환경 로드)
 # - 기본 ROS 환경 로드

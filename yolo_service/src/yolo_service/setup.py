@@ -25,6 +25,7 @@ setup(
     entry_points={
         'console_scripts': [
             'yolo_visualizer = yolo_service.yolo_to_robot_base_publisher:main',
+            'calibration = yolo_service.calibration:main',
         ],
     },
 )
