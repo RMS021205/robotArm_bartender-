@@ -125,7 +125,7 @@ class GeminiVLMNode(Node):
         if not self.sequence_active and self.prev_sequence_active:
             # Full sequence finished -> unlock for next cycle.
             self.get_logger().info("시퀀스 종료 신호 수신: 다음 탐색 허용")
-            # [수정] self.vlm_enabled = False 제거
+            # elf.vlm_enabled = False 제거 완료
             self.towel_locked = False
             self.water_locked = False
             self.towel_history.clear()
